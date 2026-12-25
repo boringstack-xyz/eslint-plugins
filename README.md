@@ -30,6 +30,7 @@ For documentation on how architecture rules are enforced in CI and review, see [
 | Package                                                                                                        | Description                                     |
 | -------------------------------------------------------------------------------------------------------------- | ----------------------------------------------- |
 | [`@boring-stack-pkg/eslint-config-locked`](./eslint-config-locked)                                             | Keeps a repo from weakening its own rules.      |
+| [`@boring-stack-pkg/lint-meta`](./lint-meta)                                                                   | Checks a repo for what ESLint can't see.        |
 | [`@boring-stack-pkg/eslint-plugin-audit-log`](./eslint-plugin-audit-log)                                       | Audit mutations, prevent PII in audit metadata. |
 | [`@boring-stack-pkg/eslint-plugin-bullmq`](./eslint-plugin-bullmq)                                             | BullMQ job conventions and safety.              |
 | [`@boring-stack-pkg/eslint-plugin-cache-keys`](./eslint-plugin-cache-keys)                                     | Cache key conventions and collision prevention. |

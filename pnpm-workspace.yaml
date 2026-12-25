@@ -1,3 +1,4 @@
 packages:
   - "eslint-plugin-*"
   - "eslint-config-*"
+  - "lint-meta"
