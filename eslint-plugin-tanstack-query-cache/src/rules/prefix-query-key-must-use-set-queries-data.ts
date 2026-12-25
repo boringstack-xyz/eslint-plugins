@@ -95,9 +95,9 @@ function getSpreadPrefixText(
 
 function findQueryKeyProperty(
   obj: TSESTree.ObjectExpression
-): TSESTree.Property | undefined {
+): TSESTree.ObjectExpressionProperty | undefined {
   return obj.properties.find(
-    (p): p is TSESTree.Property =>
+    (p): p is TSESTree.ObjectExpressionProperty =>
       p.type === AST_NODE_TYPES.Property &&
       !p.computed &&
       p.key.type === AST_NODE_TYPES.Identifier &&

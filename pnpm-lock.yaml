@@ -21,8 +21,8 @@ importers:
   eslint-plugin-audit-log:
     dependencies:
       '@typescript-eslint/utils':
-        specifier: 8.0.0
-        version: 8.0.0(eslint@9.0.0)(typescript@6.0.3)
+        specifier: 8.77.0
+        version: 8.77.0(eslint@9.0.0)(typescript@6.0.3)
       micromatch:
         specifier: 4.0.5
         version: 4.0.5
@@ -37,11 +37,11 @@ importers:
         specifier: 22.0.0
         version: 22.0.0
       '@typescript-eslint/parser':
-        specifier: 8.0.0
-        version: 8.0.0(eslint@9.0.0)(typescript@6.0.3)
+        specifier: 8.77.0
+        version: 8.77.0(eslint@9.0.0)(typescript@6.0.3)
       '@typescript-eslint/rule-tester':
-        specifier: 8.0.0
-        version: 8.0.0(@eslint/eslintrc@3.3.5)(eslint@9.0.0)(typescript@6.0.3)
+        specifier: 8.77.0
+        version: 8.77.0(eslint@9.0.0)(typescript@6.0.3)
       eslint:
         specifier: 9.0.0
         version: 9.0.0
@@ -58,8 +58,8 @@ importers:
   eslint-plugin-bullmq:
     dependencies:
       '@typescript-eslint/utils':
-        specifier: 8.0.0
-        version: 8.0.0(eslint@9.0.0)(typescript@6.0.3)
+        specifier: 8.77.0
+        version: 8.77.0(eslint@9.0.0)(typescript@6.0.3)
       micromatch:
         specifier: 4.0.5
         version: 4.0.5
@@ -74,11 +74,11 @@ importers:
         specifier: 22.0.0
         version: 22.0.0
       '@typescript-eslint/parser':
-        specifier: 8.0.0
-        version: 8.0.0(eslint@9.0.0)(typescript@6.0.3)
+        specifier: 8.77.0
+        version: 8.77.0(eslint@9.0.0)(typescript@6.0.3)
       '@typescript-eslint/rule-tester':
-        specifier: 8.0.0
-        version: 8.0.0(@eslint/eslintrc@3.3.5)(eslint@9.0.0)(typescript@6.0.3)
+        specifier: 8.77.0
+        version: 8.77.0(eslint@9.0.0)(typescript@6.0.3)
       eslint:
         specifier: 9.0.0
         version: 9.0.0
@@ -95,8 +95,8 @@ importers:
   eslint-plugin-cache-keys:
     dependencies:
       '@typescript-eslint/utils':
-        specifier: 8.0.0
-        version: 8.0.0(eslint@9.0.0)(typescript@6.0.3)
+        specifier: 8.77.0
+        version: 8.77.0(eslint@9.0.0)(typescript@6.0.3)
     devDependencies:
       '@eslint/js':
         specifier: 9.0.0
@@ -105,11 +105,11 @@ importers:
         specifier: 22.0.0
         version: 22.0.0
       '@typescript-eslint/parser':
-        specifier: 8.0.0
-        version: 8.0.0(eslint@9.0.0)(typescript@6.0.3)
+        specifier: 8.77.0
+        version: 8.77.0(eslint@9.0.0)(typescript@6.0.3)
       '@typescript-eslint/rule-tester':
-        specifier: 8.0.0
-        version: 8.0.0(@eslint/eslintrc@3.3.5)(eslint@9.0.0)(typescript@6.0.3)
+        specifier: 8.77.0
+        version: 8.77.0(eslint@9.0.0)(typescript@6.0.3)
       eslint:
         specifier: 9.0.0
         version: 9.0.0
@@ -126,8 +126,8 @@ importers:
   eslint-plugin-code-flow:
     dependencies:
       '@typescript-eslint/utils':
-        specifier: 8.0.0
-        version: 8.0.0(eslint@9.0.0)(typescript@6.0.3)
+        specifier: 8.77.0
+        version: 8.77.0(eslint@9.0.0)(typescript@6.0.3)
     devDependencies:
       '@eslint/js':
         specifier: 9.0.0
@@ -136,11 +136,11 @@ importers:
         specifier: 22.0.0
         version: 22.0.0
       '@typescript-eslint/parser':
-        specifier: '>=8.0.0'
-        version: 8.0.0(eslint@9.0.0)(typescript@6.0.3)
+        specifier: 8.77.0
+        version: 8.77.0(eslint@9.0.0)(typescript@6.0.3)
       '@typescript-eslint/rule-tester':
-        specifier: 8.0.0
-        version: 8.0.0(@eslint/eslintrc@3.3.5)(eslint@9.0.0)(typescript@6.0.3)
+        specifier: 8.77.0
+        version: 8.77.0(eslint@9.0.0)(typescript@6.0.3)
       eslint:
         specifier: 9.0.0
         version: 9.0.0
@@ -157,8 +157,8 @@ importers:
   eslint-plugin-comment-hygiene:
     dependencies:
       '@typescript-eslint/utils':
-        specifier: 8.0.0
-        version: 8.0.0(eslint@9.0.0)(typescript@6.0.3)
+        specifier: 8.77.0
+        version: 8.77.0(eslint@9.0.0)(typescript@6.0.3)
     devDependencies:
       '@eslint/js':
         specifier: 9.0.0
@@ -167,11 +167,11 @@ importers:
         specifier: 22.0.0
         version: 22.0.0
       '@typescript-eslint/parser':
-        specifier: 8.0.0
-        version: 8.0.0(eslint@9.0.0)(typescript@6.0.3)
+        specifier: 8.77.0
+        version: 8.77.0(eslint@9.0.0)(typescript@6.0.3)
       '@typescript-eslint/rule-tester':
-        specifier: 8.0.0
-        version: 8.0.0(@eslint/eslintrc@3.3.5)(eslint@9.0.0)(typescript@6.0.3)
+        specifier: 8.77.0
+        version: 8.77.0(eslint@9.0.0)(typescript@6.0.3)
       eslint:
         specifier: 9.0.0
         version: 9.0.0
@@ -188,8 +188,8 @@ importers:
   eslint-plugin-db-transactions:
     dependencies:
       '@typescript-eslint/utils':
-        specifier: 8.0.0
-        version: 8.0.0(eslint@9.0.0)(typescript@6.0.3)
+        specifier: 8.77.0
+        version: 8.77.0(eslint@9.0.0)(typescript@6.0.3)
     devDependencies:
       '@eslint/js':
         specifier: 9.0.0
@@ -198,11 +198,11 @@ importers:
         specifier: 22.0.0
         version: 22.0.0
       '@typescript-eslint/parser':
-        specifier: 8.0.0
-        version: 8.0.0(eslint@9.0.0)(typescript@6.0.3)
+        specifier: 8.77.0
+        version: 8.77.0(eslint@9.0.0)(typescript@6.0.3)
       '@typescript-eslint/rule-tester':
-        specifier: 8.0.0
-        version: 8.0.0(@eslint/eslintrc@3.3.5)(eslint@9.0.0)(typescript@6.0.3)
+        specifier: 8.77.0
+        version: 8.77.0(eslint@9.0.0)(typescript@6.0.3)
       eslint:
         specifier: 9.0.0
         version: 9.0.0
@@ -219,8 +219,8 @@ importers:
   eslint-plugin-drizzle-conventions:
     dependencies:
       '@typescript-eslint/utils':
-        specifier: 8.0.0
-        version: 8.0.0(eslint@9.0.0)(typescript@6.0.3)
+        specifier: 8.77.0
+        version: 8.77.0(eslint@9.0.0)(typescript@6.0.3)
     devDependencies:
       '@eslint/js':
         specifier: 9.0.0
@@ -229,11 +229,11 @@ importers:
         specifier: 22.0.0
         version: 22.0.0
       '@typescript-eslint/parser':
-        specifier: 8.0.0
-        version: 8.0.0(eslint@9.0.0)(typescript@6.0.3)
+        specifier: 8.77.0
+        version: 8.77.0(eslint@9.0.0)(typescript@6.0.3)
       '@typescript-eslint/rule-tester':
-        specifier: 8.0.0
-        version: 8.0.0(@eslint/eslintrc@3.3.5)(eslint@9.0.0)(typescript@6.0.3)
+        specifier: 8.77.0
+        version: 8.77.0(eslint@9.0.0)(typescript@6.0.3)
       eslint:
         specifier: 9.0.0
         version: 9.0.0
@@ -250,8 +250,8 @@ importers:
   eslint-plugin-elysia:
     dependencies:
       '@typescript-eslint/utils':
-        specifier: 8.0.0
-        version: 8.0.0(eslint@9.0.0)(typescript@6.0.3)
+        specifier: 8.77.0
+        version: 8.77.0(eslint@9.0.0)(typescript@6.0.3)
     devDependencies:
       '@eslint/js':
         specifier: 9.0.0
@@ -260,11 +260,11 @@ importers:
         specifier: 22.0.0
         version: 22.0.0
       '@typescript-eslint/parser':
-        specifier: 8.0.0
-        version: 8.0.0(eslint@9.0.0)(typescript@6.0.3)
+        specifier: 8.77.0
+        version: 8.77.0(eslint@9.0.0)(typescript@6.0.3)
       '@typescript-eslint/rule-tester':
-        specifier: 8.0.0
-        version: 8.0.0(@eslint/eslintrc@3.3.5)(eslint@9.0.0)(typescript@6.0.3)
+        specifier: 8.77.0
+        version: 8.77.0(eslint@9.0.0)(typescript@6.0.3)
       eslint:
         specifier: 9.0.0
         version: 9.0.0
@@ -281,8 +281,8 @@ importers:
   eslint-plugin-env-access:
     dependencies:
       '@typescript-eslint/utils':
-        specifier: 8.0.0
-        version: 8.0.0(eslint@9.0.0)(typescript@6.0.3)
+        specifier: 8.77.0
+        version: 8.77.0(eslint@9.0.0)(typescript@6.0.3)
       micromatch:
         specifier: 4.0.5
         version: 4.0.5
@@ -297,11 +297,11 @@ importers:
         specifier: 22.0.0
         version: 22.0.0
       '@typescript-eslint/parser':
-        specifier: 8.0.0
-        version: 8.0.0(eslint@9.0.0)(typescript@6.0.3)
+        specifier: 8.77.0
+        version: 8.77.0(eslint@9.0.0)(typescript@6.0.3)
       '@typescript-eslint/rule-tester':
-        specifier: 8.0.0
-        version: 8.0.0(@eslint/eslintrc@3.3.5)(eslint@9.0.0)(typescript@6.0.3)
+        specifier: 8.77.0
+        version: 8.77.0(eslint@9.0.0)(typescript@6.0.3)
       eslint:
         specifier: 9.0.0
         version: 9.0.0
@@ -318,18 +318,18 @@ importers:
   eslint-plugin-i18n-keys:
     dependencies:
       '@typescript-eslint/utils':
-        specifier: 8.0.0
-        version: 8.0.0(eslint@9.0.0)(typescript@6.0.3)
+        specifier: 8.77.0
+        version: 8.77.0(eslint@9.0.0)(typescript@6.0.3)
     devDependencies:
       '@types/node':
         specifier: 22.0.0
         version: 22.0.0
       '@typescript-eslint/parser':
-        specifier: 8.0.0
-        version: 8.0.0(eslint@9.0.0)(typescript@6.0.3)
+        specifier: 8.77.0
+        version: 8.77.0(eslint@9.0.0)(typescript@6.0.3)
       '@typescript-eslint/rule-tester':
-        specifier: 8.0.0
-        version: 8.0.0(@eslint/eslintrc@3.3.5)(eslint@9.0.0)(typescript@6.0.3)
+        specifier: 8.77.0
+        version: 8.77.0(eslint@9.0.0)(typescript@6.0.3)
       eslint:
         specifier: 9.0.0
         version: 9.0.0
@@ -346,8 +346,8 @@ importers:
   eslint-plugin-jwt-cookies:
     dependencies:
       '@typescript-eslint/utils':
-        specifier: 8.0.0
-        version: 8.0.0(eslint@9.0.0)(typescript@6.0.3)
+        specifier: 8.77.0
+        version: 8.77.0(eslint@9.0.0)(typescript@6.0.3)
     devDependencies:
       '@eslint/js':
         specifier: 9.0.0
@@ -356,11 +356,11 @@ importers:
         specifier: 22.0.0
         version: 22.0.0
       '@typescript-eslint/parser':
-        specifier: 8.0.0
-        version: 8.0.0(eslint@9.0.0)(typescript@6.0.3)
+        specifier: 8.77.0
+        version: 8.77.0(eslint@9.0.0)(typescript@6.0.3)
       '@typescript-eslint/rule-tester':
-        specifier: 8.0.0
-        version: 8.0.0(@eslint/eslintrc@3.3.5)(eslint@9.0.0)(typescript@6.0.3)
+        specifier: 8.77.0
+        version: 8.77.0(eslint@9.0.0)(typescript@6.0.3)
       eslint:
         specifier: 9.0.0
         version: 9.0.0
@@ -377,8 +377,8 @@ importers:
   eslint-plugin-module-boundaries:
     dependencies:
       '@typescript-eslint/utils':
-        specifier: 8.0.0
-        version: 8.0.0(eslint@9.0.0)(typescript@6.0.3)
+        specifier: 8.77.0
+        version: 8.77.0(eslint@9.0.0)(typescript@6.0.3)
     devDependencies:
       '@eslint/js':
         specifier: 9.0.0
@@ -387,11 +387,11 @@ importers:
         specifier: 22.0.0
         version: 22.0.0
       '@typescript-eslint/parser':
-        specifier: 8.0.0
-        version: 8.0.0(eslint@9.0.0)(typescript@6.0.3)
+        specifier: 8.77.0
+        version: 8.77.0(eslint@9.0.0)(typescript@6.0.3)
       '@typescript-eslint/rule-tester':
-        specifier: 8.0.0
-        version: 8.0.0(@eslint/eslintrc@3.3.5)(eslint@9.0.0)(typescript@6.0.3)
+        specifier: 8.77.0
+        version: 8.77.0(eslint@9.0.0)(typescript@6.0.3)
       eslint:
         specifier: 9.0.0
         version: 9.0.0
@@ -408,8 +408,8 @@ importers:
   eslint-plugin-oauth-security:
     dependencies:
       '@typescript-eslint/utils':
-        specifier: 8.0.0
-        version: 8.0.0(eslint@9.0.0)(typescript@6.0.3)
+        specifier: 8.77.0
+        version: 8.77.0(eslint@9.0.0)(typescript@6.0.3)
       micromatch:
         specifier: 4.0.5
         version: 4.0.5
@@ -424,11 +424,11 @@ importers:
         specifier: 22.0.0
         version: 22.0.0
       '@typescript-eslint/parser':
-        specifier: 8.0.0
-        version: 8.0.0(eslint@9.0.0)(typescript@6.0.3)
+        specifier: 8.77.0
+        version: 8.77.0(eslint@9.0.0)(typescript@6.0.3)
       '@typescript-eslint/rule-tester':
-        specifier: 8.0.0
-        version: 8.0.0(@eslint/eslintrc@3.3.5)(eslint@9.0.0)(typescript@6.0.3)
+        specifier: 8.77.0
+        version: 8.77.0(eslint@9.0.0)(typescript@6.0.3)
       eslint:
         specifier: 9.0.0
         version: 9.0.0
@@ -445,8 +445,8 @@ importers:
   eslint-plugin-react-component-architecture:
     dependencies:
       '@typescript-eslint/utils':
-        specifier: 8.0.0
-        version: 8.0.0(eslint@9.0.0)(typescript@6.0.3)
+        specifier: 8.77.0
+        version: 8.77.0(eslint@9.0.0)(typescript@6.0.3)
       yaml:
         specifier: 2.4.1
         version: 2.4.1
@@ -458,11 +458,11 @@ importers:
         specifier: 22.0.0
         version: 22.0.0
       '@typescript-eslint/parser':
-        specifier: 8.0.0
-        version: 8.0.0(eslint@9.0.0)(typescript@6.0.3)
+        specifier: 8.77.0
+        version: 8.77.0(eslint@9.0.0)(typescript@6.0.3)
       '@typescript-eslint/rule-tester':
-        specifier: 8.0.0
-        version: 8.0.0(@eslint/eslintrc@3.3.5)(eslint@9.0.0)(typescript@6.0.3)
+        specifier: 8.77.0
+        version: 8.77.0(eslint@9.0.0)(typescript@6.0.3)
       eslint:
         specifier: 9.0.0
         version: 9.0.0
@@ -479,8 +479,8 @@ importers:
   eslint-plugin-resource-architecture:
     dependencies:
       '@typescript-eslint/utils':
-        specifier: 8.0.0
-        version: 8.0.0(eslint@9.0.0)(typescript@6.0.3)
+        specifier: 8.77.0
+        version: 8.77.0(eslint@9.0.0)(typescript@6.0.3)
       micromatch:
         specifier: 4.0.5
         version: 4.0.5
@@ -495,11 +495,11 @@ importers:
         specifier: 22.0.0
         version: 22.0.0
       '@typescript-eslint/parser':
-        specifier: 8.0.0
-        version: 8.0.0(eslint@9.0.0)(typescript@6.0.3)
+        specifier: 8.77.0
+        version: 8.77.0(eslint@9.0.0)(typescript@6.0.3)
       '@typescript-eslint/rule-tester':
-        specifier: 8.0.0
-        version: 8.0.0(@eslint/eslintrc@3.3.5)(eslint@9.0.0)(typescript@6.0.3)
+        specifier: 8.77.0
+        version: 8.77.0(eslint@9.0.0)(typescript@6.0.3)
       eslint:
         specifier: 9.0.0
         version: 9.0.0
@@ -516,8 +516,8 @@ importers:
   eslint-plugin-stripe-webhooks:
     dependencies:
       '@typescript-eslint/utils':
-        specifier: 8.0.0
-        version: 8.0.0(eslint@9.0.0)(typescript@6.0.3)
+        specifier: 8.77.0
+        version: 8.77.0(eslint@9.0.0)(typescript@6.0.3)
     devDependencies:
       '@eslint/js':
         specifier: 9.0.0
@@ -526,11 +526,11 @@ importers:
         specifier: 22.0.0
         version: 22.0.0
       '@typescript-eslint/parser':
-        specifier: 8.0.0
-        version: 8.0.0(eslint@9.0.0)(typescript@6.0.3)
+        specifier: 8.77.0
+        version: 8.77.0(eslint@9.0.0)(typescript@6.0.3)
       '@typescript-eslint/rule-tester':
-        specifier: 8.0.0
-        version: 8.0.0(@eslint/eslintrc@3.3.5)(eslint@9.0.0)(typescript@6.0.3)
+        specifier: 8.77.0
+        version: 8.77.0(eslint@9.0.0)(typescript@6.0.3)
       eslint:
         specifier: 9.0.0
         version: 9.0.0
@@ -547,8 +547,8 @@ importers:
   eslint-plugin-structured-logging:
     dependencies:
       '@typescript-eslint/utils':
-        specifier: 8.0.0
-        version: 8.0.0(eslint@9.0.0)(typescript@6.0.3)
+        specifier: 8.77.0
+        version: 8.77.0(eslint@9.0.0)(typescript@6.0.3)
     devDependencies:
       '@eslint/js':
         specifier: 9.0.0
@@ -557,11 +557,11 @@ importers:
         specifier: 22.0.0
         version: 22.0.0
       '@typescript-eslint/parser':
-        specifier: 8.0.0
-        version: 8.0.0(eslint@9.0.0)(typescript@6.0.3)
+        specifier: 8.77.0
+        version: 8.77.0(eslint@9.0.0)(typescript@6.0.3)
       '@typescript-eslint/rule-tester':
-        specifier: 8.0.0
-        version: 8.0.0(@eslint/eslintrc@3.3.5)(eslint@9.0.0)(typescript@6.0.3)
+        specifier: 8.77.0
+        version: 8.77.0(eslint@9.0.0)(typescript@6.0.3)
       eslint:
         specifier: 9.0.0
         version: 9.0.0
@@ -578,8 +578,8 @@ importers:
   eslint-plugin-tanstack-query-cache:
     dependencies:
       '@typescript-eslint/utils':
-        specifier: 8.0.0
-        version: 8.0.0(eslint@9.0.0)(typescript@6.0.3)
+        specifier: 8.77.0
+        version: 8.77.0(eslint@9.0.0)(typescript@6.0.3)
     devDependencies:
       '@eslint/js':
         specifier: 9.0.0
@@ -588,11 +588,11 @@ importers:
         specifier: 22.0.0
         version: 22.0.0
       '@typescript-eslint/parser':
-        specifier: 8.0.0
-        version: 8.0.0(eslint@9.0.0)(typescript@6.0.3)
+        specifier: 8.77.0
+        version: 8.77.0(eslint@9.0.0)(typescript@6.0.3)
       '@typescript-eslint/rule-tester':
-        specifier: 8.0.0
-        version: 8.0.0(@eslint/eslintrc@3.3.5)(eslint@9.0.0)(typescript@6.0.3)
+        specifier: 8.77.0
+        version: 8.77.0(eslint@9.0.0)(typescript@6.0.3)
       eslint:
         specifier: 9.0.0
         version: 9.0.0
@@ -609,8 +609,8 @@ importers:
   eslint-plugin-test-conventions:
     dependencies:
       '@typescript-eslint/utils':
-        specifier: 8.0.0
-        version: 8.0.0(eslint@9.0.0)(typescript@6.0.3)
+        specifier: 8.77.0
+        version: 8.77.0(eslint@9.0.0)(typescript@6.0.3)
       micromatch:
         specifier: 4.0.5
         version: 4.0.5
@@ -625,11 +625,11 @@ importers:
         specifier: 22.0.0
         version: 22.0.0
       '@typescript-eslint/parser':
-        specifier: 8.0.0
-        version: 8.0.0(eslint@9.0.0)(typescript@6.0.3)
+        specifier: 8.77.0
+        version: 8.77.0(eslint@9.0.0)(typescript@6.0.3)
       '@typescript-eslint/rule-tester':
-        specifier: 8.0.0
-        version: 8.0.0(@eslint/eslintrc@3.3.5)(eslint@9.0.0)(typescript@6.0.3)
+        specifier: 8.77.0
+        version: 8.77.0(eslint@9.0.0)(typescript@6.0.3)
       eslint:
         specifier: 9.0.0
         version: 9.0.0
@@ -646,8 +646,8 @@ importers:
   eslint-plugin-three:
     dependencies:
       '@typescript-eslint/utils':
-        specifier: 8.0.0
-        version: 8.0.0(eslint@9.0.0)(typescript@6.0.3)
+        specifier: 8.77.0
+        version: 8.77.0(eslint@9.0.0)(typescript@6.0.3)
     devDependencies:
       '@eslint/js':
         specifier: 9.0.0
@@ -656,11 +656,11 @@ importers:
         specifier: 22.0.0
         version: 22.0.0
       '@typescript-eslint/parser':
-        specifier: 8.0.0
-        version: 8.0.0(eslint@9.0.0)(typescript@6.0.3)
+        specifier: 8.77.0
+        version: 8.77.0(eslint@9.0.0)(typescript@6.0.3)
       '@typescript-eslint/rule-tester':
-        specifier: 8.0.0
-        version: 8.0.0(@eslint/eslintrc@3.3.5)(eslint@9.0.0)(typescript@6.0.3)
+        specifier: 8.77.0
+        version: 8.77.0(eslint@9.0.0)(typescript@6.0.3)
       eslint:
         specifier: 9.0.0
         version: 9.0.0
@@ -1052,6 +1052,9 @@ packages:
     resolution: {integrity: sha512-93zYdMES/c1D69yZiKDBj0V24vqNzB/koF26KPaagAfd3P/4gUlh3Dys5ogAK+Exi9QyzlD8x/08Zt7wIKcDcA==}
     deprecated: Use @eslint/object-schema instead
 
+  '@isaacs/nonrecursive-glob-match@1.1.13':
+    resolution: {integrity: sha512-ap2HdFYRGVOtvlEWco4U6rroKG8eFIjVCZPggbCBzctGQ/b/U6AFpfYiQazEkpo7aHxf6e7rJjjuRttbcgCylQ==}
+
   '@jest/schemas@29.6.3':
     resolution: {integrity: sha512-mo5j5X+jIZmJQveBKeS/clAueipV7KgiX1vMgCxam1RNYiqE1w62n0/tJJnHtjW8ZHcQco5gY85jA3mi0L+nSA==}
     engines: {node: ^14.15.0 || ^16.10.0 || >=18.0.0}
@@ -1246,48 +1249,62 @@ packages:
   '@types/node@22.0.0':
     resolution: {integrity: sha512-VT7KSYudcPOzP5Q0wfbowyNLaVR8QWUdw+088uFWwfvpY6uCWaXpqV6ieLAu9WBcnTa7H4Z5RLK8I5t2FuOcqw==}
 
-  '@typescript-eslint/parser@8.0.0':
-    resolution: {integrity: sha512-pS1hdZ+vnrpDIxuFXYQpLTILglTjSYJ9MbetZctrUawogUsPdz31DIIRZ9+rab0LhYNTsk88w4fIzVheiTbWOQ==}
+  '@typescript-eslint/parser@8.77.0':
+    resolution: {integrity: sha512-9M/kEOFLgqgTYZTymcJHmv/lt7+sF5dcvgr31AJkuM3aEPVpEzm7QFa+FnzbdhEAk6ZFWbMCClMwWKVUKTuKjQ==}
     engines: {node: ^18.18.0 || ^20.9.0 || >=21.1.0}
     peerDependencies:
-      eslint: ^8.57.0 || ^9.0.0
-      typescript: '*'
+      eslint: ^8.57.0 || ^9.0.0 || ^10.0.0
+      typescript: '>=4.8.4 <6.1.0'
+
+  '@typescript-eslint/project-service@8.77.0':
+    resolution: {integrity: sha512-l12aAWXIt75NneURk/9B/QhN95eV+5Vq8uRxFIAZeaJwMZEDyMrdZCWb5ahXLigU5h4LBX6r9F2mcee45rXKnQ==}
+    engines: {node: ^18.18.0 || ^20.9.0 || >=21.1.0}
+    peerDependencies:
+      typescript: '>=4.8.4 <6.1.0'
+
+  '@typescript-eslint/rule-tester@8.77.0':
+    resolution: {integrity: sha512-a1HYtpIuba5fNgIvjnMo8557xasfN3sP9hiOqHv7q5FIVR28zivHgfFx+luL/Wu0nOlY/hBYBluRf9eYfpxKOQ==}
+    engines: {node: ^18.18.0 || ^20.9.0 || >=21.1.0}
+    peerDependencies:
+      eslint: ^8.57.0 || ^9.0.0 || ^10.0.0
+      typescript: '>=4.8.4 <6.1.0'
+
+  '@typescript-eslint/scope-manager@8.77.0':
+    resolution: {integrity: sha512-XwAZH/uDu+mmfxj+8RQQPVJhAKi+sXVMB2Q2GmfhlpdBgi1EgyZikbT2UpqhUBsWryOxY36euvrTygKb/hiPpg==}
+    engines: {node: ^18.18.0 || ^20.9.0 || >=21.1.0}
+
+  '@typescript-eslint/tsconfig-utils@8.77.0':
+    resolution: {integrity: sha512-0L+RQvK6DSK4OMfYilcVVbUEbNQfbNv5CNYROO/iTOZ3P2+KFP+D7aPQQIwhUovrNFQGxp4i7ZAEk7A5mmtONg==}
+    engines: {node: ^18.18.0 || ^20.9.0 || >=21.1.0}
+    peerDependencies:
+      typescript: '>=4.8.4 <6.1.0'
+
+  '@typescript-eslint/types@8.77.0':
+    resolution: {integrity: sha512-NHEz9nEsuZ/r0TdZsix3DesI3E6RYtkg/AjvomHxMQxh0/UCmLf9Ie2SJ08gxosqbygj/GHlMl//cnaIjxb8aA==}
+    engines: {node: ^18.18.0 || ^20.9.0 || >=21.1.0}
+
+  '@typescript-eslint/typescript-estree@8.77.0':
+    resolution: {integrity: sha512-vzGgZBLFLQjFSP57Zb+HD1KG+xvS6XnJWJDl7EwYFuD2onhBNOLg5cXGls/MJUedEIy/+iO8OhCijFzA1TDSFw==}
+    engines: {node: ^18.18.0 || ^20.9.0 || >=21.1.0}
+    peerDependencies:
+      '@typescript/native': npm:typescript@>=7.1.0-dev.20261009.1 || >=7.1.0-beta <7.1.0-dev
+      tsrs: '>=7.1.0-beta.tsrs2'
+      typescript: '>=4.8.4 <6.1.0'
     peerDependenciesMeta:
-      typescript:
+      '@typescript/native':
+        optional: true
+      tsrs:
         optional: true
 
-  '@typescript-eslint/rule-tester@8.0.0':
-    resolution: {integrity: sha512-mYINoxt2DnRDl+X0Er134e6lxTrpb6enfKkea4RIjucd+YjsLzTSSkN40hiU4CB5kOjM17xJVm25TiZJLZMRMw==}
+  '@typescript-eslint/utils@8.77.0':
+    resolution: {integrity: sha512-KYzsvQe0SpAbLwxQr4QgCNhOl6Vq3HvcqS73GUsZbSWS2Q+XnyQkKB3PffGvMmwZabUfGBp7BVz7xSad077IOA==}
     engines: {node: ^18.18.0 || ^20.9.0 || >=21.1.0}
     peerDependencies:
-      '@eslint/eslintrc': '>=2'
-      eslint: ^8.57.0 || ^9.0.0
+      eslint: ^8.57.0 || ^9.0.0 || ^10.0.0
+      typescript: '>=4.8.4 <6.1.0'
 
-  '@typescript-eslint/scope-manager@8.0.0':
-    resolution: {integrity: sha512-V0aa9Csx/ZWWv2IPgTfY7T4agYwJyILESu/PVqFtTFz9RIS823mAze+NbnBI8xiwdX3iqeQbcTYlvB04G9wyQw==}
-    engines: {node: ^18.18.0 || ^20.9.0 || >=21.1.0}
-
-  '@typescript-eslint/types@8.0.0':
-    resolution: {integrity: sha512-wgdSGs9BTMWQ7ooeHtu5quddKKs5Z5dS+fHLbrQI+ID0XWJLODGMHRfhwImiHoeO2S5Wir2yXuadJN6/l4JRxw==}
-    engines: {node: ^18.18.0 || ^20.9.0 || >=21.1.0}
-
-  '@typescript-eslint/typescript-estree@8.0.0':
-    resolution: {integrity: sha512-5b97WpKMX+Y43YKi4zVcCVLtK5F98dFls3Oxui8LbnmRsseKenbbDinmvxrWegKDMmlkIq/XHuyy0UGLtpCDKg==}
-    engines: {node: ^18.18.0 || ^20.9.0 || >=21.1.0}
-    peerDependencies:
-      typescript: '*'
-    peerDependenciesMeta:
-      typescript:
-        optional: true
-
-  '@typescript-eslint/utils@8.0.0':
-    resolution: {integrity: sha512-k/oS/A/3QeGLRvOWCg6/9rATJL5rec7/5s1YmdS0ZU6LHveJyGFwBvLhSRBv6i9xaj7etmosp+l+ViN1I9Aj/Q==}
-    engines: {node: ^18.18.0 || ^20.9.0 || >=21.1.0}
-    peerDependencies:
-      eslint: ^8.57.0 || ^9.0.0
-
-  '@typescript-eslint/visitor-keys@8.0.0':
-    resolution: {integrity: sha512-oN0K4nkHuOyF3PVMyETbpP5zp6wfyOvm7tWhTMfoqxSSsPmJIh6JNASuZDlODE8eE+0EB9uar+6+vxr9DBTYOA==}
+  '@typescript-eslint/visitor-keys@8.77.0':
+    resolution: {integrity: sha512-e9PamQeZQ8a69fJwJ4jX18GIGFUgnax2uKBVWJlXznN7wJI8crevWDo3hKIDE5Yw9MAwlb7ICG/uV3DAq4EfsQ==}
     engines: {node: ^18.18.0 || ^20.9.0 || >=21.1.0}
 
   '@vitest/expect@2.0.0':
@@ -1358,6 +1375,10 @@ packages:
   balanced-match@1.0.2:
     resolution: {integrity: sha512-3oSeUO0TMV67hN1AmbXsK4yaqU7tjiHlbxRDZOpH0KW9+CeX4bRAaX0Anxt0tx2MrpRpWwQaPwIlISEJhYU5Pw==}
 
+  balanced-match@4.0.4:
+    resolution: {integrity: sha512-BLrgEcRTwX2o6gGxGOCNyMvGSp35YofuYzw9h1IMTRmKqttAZZVU67bdb9Pr2vUHA8+j3i2tJfjO6C6+4myGTA==}
+    engines: {node: 18 || 20 || >=22}
+
   better-path-resolve@1.0.0:
     resolution: {integrity: sha512-pbnl5XzGBdrFU/wT4jqmJVPn2B6UHPBOhzMQkY/SPUPB6QtUXtmBHBIwCbXJol93mOpGMnQyP/+BB19q04xj7g==}
     engines: {node: '>=4'}
@@ -1369,8 +1390,9 @@ packages:
   brace-expansion@1.1.14:
     resolution: {integrity: sha512-MWPGfDxnyzKU7rNOW9SP/c50vi3xrmrua/+6hfPbCS2ABNWfx24vPidzvC7krjU/RTo235sV776ymlsMtGKj8g==}
 
-  brace-expansion@2.1.0:
-    resolution: {integrity: sha512-TN1kCZAgdgweJhWWpgKYrQaMNHcDULHkWwQIspdtjV4Y5aurRdZpjAqn6yX3FPqTA9ngHCc4hJxMAMgGfve85w==}
+  brace-expansion@5.1.6:
+    resolution: {integrity: sha512-5lEFQ+l0ycwynRkc7f9Cny32Pe2tmBvE2G7qtlXR+bFo270j9N0v5pUDuJQDzbzFPwVjEEijs70FMeAnv4bsSw==}
+    engines: {node: 20 || >=22}
 
   braces@3.0.3:
     resolution: {integrity: sha512-yQbXgO/OSZVD2IsiLlro+7Hf6Q18EJrKSEsdoMzKePKXct3gvD8oLcOQdIzGupr5Fj+EDe8gO/lxc1BzfMpxvA==}
@@ -1498,6 +1520,10 @@ packages:
   eslint-visitor-keys@4.2.1:
     resolution: {integrity: sha512-Uhdk5sfqcee/9H/rCOJikYz67o0a2Tw2hGRPOG2Y1R2dg7brRe1uG0yaNQDHu+TO/uQPF/5eCapvYSmHUjt7JQ==}
     engines: {node: ^18.18.0 || ^20.9.0 || >=21.1.0}
+
+  eslint-visitor-keys@5.0.1:
+    resolution: {integrity: sha512-tD40eHxA35h0PEIZNeIjkHoDR4YjjJp34biM0mDvplBe//mB+IHCqHDGV7pxF+7MklTvighcCPPZC7ynWyjdTA==}
+    engines: {node: ^20.19.0 || ^22.13.0 || >=24}
 
   eslint@9.0.0:
     resolution: {integrity: sha512-IMryZ5SudxzQvuod6rUdIUz29qFItWx281VhtFVc2Psy/ZhlCeD/5DT6lBIJ4H3G+iamGJoTln1v+QSuPw0p7Q==}
@@ -1799,12 +1825,12 @@ packages:
     resolution: {integrity: sha512-vqiC06CuhBTUdZH+RYl8sFrL096vA45Ok5ISO6sE/Mr1jRbGH4Csnhi8f3wKVl7x8mO4Au7Ir9D3Oyv1VYMFJw==}
     engines: {node: '>=12'}
 
+  minimatch@11.0.23:
+    resolution: {integrity: sha512-WHiydKyU5ZyO/Oyu3Cvgzx/P6Gxh8B7Gef9f+AprkOKVyFkCFuxPxvf1zCG1RUiQ1XkKINqazRCtpQSWgAm4Hw==}
+    engines: {node: 20 || >=22}
+
   minimatch@3.1.5:
     resolution: {integrity: sha512-VgjWUsnnT6n+NUk6eZq77zeFdpW2LWDzP6zFGrCbHXiYNul5Dzqk2HHQ5uFH2DNW5Xbp8+jVzaeNt94ssEEl4w==}
-
-  minimatch@9.0.9:
-    resolution: {integrity: sha512-OBwBN9AL4dqmETlpS2zasx+vTeWclWzkblfZk7KTA5j3jeOONz/tRCnZomUyvNg83wL5Zv9Ss6HMJXAgL8R2Yg==}
-    engines: {node: '>=16 || 14 >=14.17'}
 
   mri@1.2.0:
     resolution: {integrity: sha512-tzzskb3bG8LvYGFF/mDTpq3jpI6Q9wc3LEmBaghu+DdCssd1FakN7Bc0hVNmEyGq1bq3RgfkCb3cmQLpNPOroA==}
@@ -2156,11 +2182,11 @@ packages:
     resolution: {integrity: sha512-L0Orpi8qGpRG//Nd+H90vFB+3iHnue1zSSGmNOOCh1GLJ7rUKVwV2HvijphGQS2UmhUZewS9VgvxYIdgr+fG1A==}
     hasBin: true
 
-  ts-api-utils@1.4.3:
-    resolution: {integrity: sha512-i3eMG77UTMD0hZhgRS562pv83RC6ukSAC2GMNWc+9dieh/+jDM5u5YG+NHX6VNDRHQcHwmsTHctP9LhbC3WxVw==}
-    engines: {node: '>=16'}
+  ts-api-utils@2.5.0:
+    resolution: {integrity: sha512-OJ/ibxhPlqrMM0UiNHJ/0CKQkoKF243/AEmplt3qpRgkW8VG7IfOS41h7V8TjITqdByHzrjcS/2si+y4lIh8NA==}
+    engines: {node: '>=18.12'}
     peerDependencies:
-      typescript: '>=4.2.0'
+      typescript: '>=4.8.4'
 
   ts-interface-checker@0.1.13:
     resolution: {integrity: sha512-Y/arvbn+rrz3JCKl9C4kVNfTfSm2/mEp5FSz5EsZSANGPSlQrpRI5M4PKF+mJnE52jOO90PnPSc3Ur3bTQw0gA==}
@@ -2651,6 +2677,8 @@ snapshots:
 
   '@humanwhocodes/object-schema@2.0.3': {}
 
+  '@isaacs/nonrecursive-glob-match@1.1.13': {}
+
   '@jest/schemas@29.6.3':
     dependencies:
       '@sinclair/typebox': 0.27.10
@@ -2790,70 +2818,88 @@ snapshots:
     dependencies:
       undici-types: 6.11.1
 
-  '@typescript-eslint/parser@8.0.0(eslint@9.0.0)(typescript@6.0.3)':
+  '@typescript-eslint/parser@8.77.0(eslint@9.0.0)(typescript@6.0.3)':
     dependencies:
-      '@typescript-eslint/scope-manager': 8.0.0
-      '@typescript-eslint/types': 8.0.0
-      '@typescript-eslint/typescript-estree': 8.0.0(typescript@6.0.3)
-      '@typescript-eslint/visitor-keys': 8.0.0
+      '@typescript-eslint/scope-manager': 8.77.0
+      '@typescript-eslint/types': 8.77.0
+      '@typescript-eslint/typescript-estree': 8.77.0(typescript@6.0.3)
+      '@typescript-eslint/visitor-keys': 8.77.0
       debug: 4.4.3
       eslint: 9.0.0
-    optionalDependencies:
+      typescript: 6.0.3
+    transitivePeerDependencies:
+      - '@typescript/native'
+      - supports-color
+      - tsrs
+
+  '@typescript-eslint/project-service@8.77.0(typescript@6.0.3)':
+    dependencies:
+      '@typescript-eslint/tsconfig-utils': 8.77.0(typescript@6.0.3)
+      '@typescript-eslint/types': 8.77.0
+      debug: 4.4.3
       typescript: 6.0.3
     transitivePeerDependencies:
       - supports-color
 
-  '@typescript-eslint/rule-tester@8.0.0(@eslint/eslintrc@3.3.5)(eslint@9.0.0)(typescript@6.0.3)':
+  '@typescript-eslint/rule-tester@8.77.0(eslint@9.0.0)(typescript@6.0.3)':
     dependencies:
-      '@eslint/eslintrc': 3.3.5
-      '@typescript-eslint/typescript-estree': 8.0.0(typescript@6.0.3)
-      '@typescript-eslint/utils': 8.0.0(eslint@9.0.0)(typescript@6.0.3)
+      '@typescript-eslint/parser': 8.77.0(eslint@9.0.0)(typescript@6.0.3)
+      '@typescript-eslint/typescript-estree': 8.77.0(typescript@6.0.3)
+      '@typescript-eslint/utils': 8.77.0(eslint@9.0.0)(typescript@6.0.3)
       ajv: 6.15.0
       eslint: 9.0.0
       json-stable-stringify-without-jsonify: 1.0.1
       lodash.merge: 4.6.2
       semver: 7.8.0
+      typescript: 6.0.3
     transitivePeerDependencies:
+      - '@typescript/native'
       - supports-color
-      - typescript
+      - tsrs
 
-  '@typescript-eslint/scope-manager@8.0.0':
+  '@typescript-eslint/scope-manager@8.77.0':
     dependencies:
-      '@typescript-eslint/types': 8.0.0
-      '@typescript-eslint/visitor-keys': 8.0.0
+      '@typescript-eslint/types': 8.77.0
+      '@typescript-eslint/visitor-keys': 8.77.0
 
-  '@typescript-eslint/types@8.0.0': {}
-
-  '@typescript-eslint/typescript-estree@8.0.0(typescript@6.0.3)':
+  '@typescript-eslint/tsconfig-utils@8.77.0(typescript@6.0.3)':
     dependencies:
-      '@typescript-eslint/types': 8.0.0
-      '@typescript-eslint/visitor-keys': 8.0.0
+      typescript: 6.0.3
+
+  '@typescript-eslint/types@8.77.0': {}
+
+  '@typescript-eslint/typescript-estree@8.77.0(typescript@6.0.3)':
+    dependencies:
+      '@typescript-eslint/project-service': 8.77.0(typescript@6.0.3)
+      '@typescript-eslint/tsconfig-utils': 8.77.0(typescript@6.0.3)
+      '@typescript-eslint/types': 8.77.0
+      '@typescript-eslint/visitor-keys': 8.77.0
       debug: 4.4.3
-      globby: 11.1.0
-      is-glob: 4.0.3
-      minimatch: 9.0.9
+      minimatch: 11.0.23
       semver: 7.8.0
-      ts-api-utils: 1.4.3(typescript@6.0.3)
-    optionalDependencies:
+      tinyglobby: 0.2.16
+      ts-api-utils: 2.5.0(typescript@6.0.3)
       typescript: 6.0.3
     transitivePeerDependencies:
       - supports-color
 
-  '@typescript-eslint/utils@8.0.0(eslint@9.0.0)(typescript@6.0.3)':
+  '@typescript-eslint/utils@8.77.0(eslint@9.0.0)(typescript@6.0.3)':
     dependencies:
       '@eslint-community/eslint-utils': 4.9.1(eslint@9.0.0)
-      '@typescript-eslint/scope-manager': 8.0.0
-      '@typescript-eslint/types': 8.0.0
-      '@typescript-eslint/typescript-estree': 8.0.0(typescript@6.0.3)
+      '@typescript-eslint/scope-manager': 8.77.0
+      '@typescript-eslint/types': 8.77.0
+      '@typescript-eslint/typescript-estree': 8.77.0(typescript@6.0.3)
       eslint: 9.0.0
+      typescript: 6.0.3
     transitivePeerDependencies:
+      - '@typescript/native'
       - supports-color
-      - typescript
+      - tsrs
 
-  '@typescript-eslint/visitor-keys@8.0.0':
+  '@typescript-eslint/visitor-keys@8.77.0':
     dependencies:
-      '@typescript-eslint/types': 8.0.0
-      eslint-visitor-keys: 3.4.3
+      '@typescript-eslint/types': 8.77.0
+      eslint-visitor-keys: 5.0.1
 
   '@vitest/expect@2.0.0':
     dependencies:
@@ -2925,6 +2971,8 @@ snapshots:
 
   balanced-match@1.0.2: {}
 
+  balanced-match@4.0.4: {}
+
   better-path-resolve@1.0.0:
     dependencies:
       is-windows: 1.0.2
@@ -2936,9 +2984,9 @@ snapshots:
       balanced-match: 1.0.2
       concat-map: 0.0.1
 
-  brace-expansion@2.1.0:
+  brace-expansion@5.1.6:
     dependencies:
-      balanced-match: 1.0.2
+      balanced-match: 4.0.4
 
   braces@3.0.3:
     dependencies:
@@ -3093,6 +3141,8 @@ snapshots:
   eslint-visitor-keys@3.4.3: {}
 
   eslint-visitor-keys@4.2.1: {}
+
+  eslint-visitor-keys@5.0.1: {}
 
   eslint@9.0.0:
     dependencies:
@@ -3404,13 +3454,14 @@ snapshots:
 
   mimic-fn@4.0.0: {}
 
+  minimatch@11.0.23:
+    dependencies:
+      '@isaacs/nonrecursive-glob-match': 1.1.13
+      brace-expansion: 5.1.6
+
   minimatch@3.1.5:
     dependencies:
       brace-expansion: 1.1.14
-
-  minimatch@9.0.9:
-    dependencies:
-      brace-expansion: 2.1.0
 
   mri@1.2.0: {}
 
@@ -3713,7 +3764,7 @@ snapshots:
 
   tree-kill@1.2.2: {}
 
-  ts-api-utils@1.4.3(typescript@6.0.3):
+  ts-api-utils@2.5.0(typescript@6.0.3):
     dependencies:
       typescript: 6.0.3
 

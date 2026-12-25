@@ -289,7 +289,7 @@ export const typedEventNamesRule = createRule<RuleOptions, MessageIds>({
           value.quasis.length === 1
         ) {
           const quasi = value.quasis[0];
-          const raw = quasi === undefined ? "" : quasi.value.cooked;
+          const raw = quasi === undefined ? "" : (quasi.value.cooked ?? quasi.value.raw);
           if (!events.has(raw)) {
             context.report({
               node: value,
