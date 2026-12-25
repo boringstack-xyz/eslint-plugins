@@ -77,26 +77,22 @@ export const logicHasTest = defineRule({
     files: ["src/**/*.{service,utils}.ts"] as readonly string[],
     ignore: [] as readonly string[]
   },
-  run: (repo, { files, ignore }) =>
-    repo
+  run: (repo, { files, ignore }) => {
+    const tests = repo.files(["**/*.test.{js,jsx,ts,tsx}"]);
+
+    return repo
       .files(files, [...ignore, "**/*.test.*"])
       .filter((file) => {
-        const base = file.replace(/\.[jt]sx?$/, "");
+        const start = file.replace(/[jt]sx?$/, "");
 
-        return (
-          repo.files([`${escapeGlob(base)}{,.*}.test.{js,jsx,ts,tsx}`])
-            .length === 0
-        );
+        return !tests.some((test) => test.startsWith(start));
       })
       .map((file) => ({
         file,
         message: "Add a test next to it, named after it."
-      }))
+      }));
+  }
 });
-
-function escapeGlob(path: string): string {
-  return path.replace(/[()[\]{}!*?]/g, "\\$&");
-}
 
 export const skippedTestsTracked = defineRule({
   description: "A skipped test links to the issue that brings it back.",
