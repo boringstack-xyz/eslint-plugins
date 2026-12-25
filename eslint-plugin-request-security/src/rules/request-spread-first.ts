@@ -1,4 +1,4 @@
-import { AST_NODE_TYPES, type TSESTree } from "@typescript-eslint/utils";
+import { AST_NODE_TYPES } from "@typescript-eslint/utils";
 import type { JSONSchema4 } from "@typescript-eslint/utils/json-schema";
 
 import { DEFAULT_REQUEST_NAMES, isRequestPart } from "../utils/request";
@@ -57,19 +57,20 @@ export const requestSpreadFirstRule = createRule<RuleOptions, MessageIds>({
           return;
         }
 
-        const before = parent.properties
-          .slice(0, parent.properties.indexOf(node))
-          .find(
-            (property): property is TSESTree.Property =>
-              property.type === AST_NODE_TYPES.Property
-          );
+        for (const property of parent.properties) {
+          if (property === node) {
+            return;
+          }
 
-        if (before) {
-          context.report({
-            node,
-            messageId: "overrides",
-            data: { key: context.sourceCode.getText(before.key) }
-          });
+          if (property.type === AST_NODE_TYPES.Property) {
+            context.report({
+              node,
+              messageId: "overrides",
+              data: { key: context.sourceCode.getText(property.key) }
+            });
+
+            return;
+          }
         }
       }
     };

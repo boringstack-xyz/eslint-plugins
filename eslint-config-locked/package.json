@@ -51,10 +51,10 @@
   },
   "devDependencies": {
     "@types/node": "22.0.0",
-    "eslint": "10.15.0",
-    "tsup": "8.0.0",
+    "eslint": "9.39.5",
+    "tsup": "8.5.1",
     "typescript": "6.0.3",
-    "vitest": "2.0.0"
+    "vitest": "4.1.12"
   },
   "bin": {
     "eslint-locked": "./dist/cli.js"

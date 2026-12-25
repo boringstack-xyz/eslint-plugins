@@ -240,16 +240,20 @@ export const routeMustCheckPermissionRule = createRule<RuleOptions, MessageIds>(
       }
 
       function propertyText(node: TSESTree.Node, key: string): string {
-        const property =
-          node.type === AST_NODE_TYPES.ObjectExpression
-            ? node.properties.find(
-                (item): item is TSESTree.Property =>
-                  item.type === AST_NODE_TYPES.Property &&
-                  nameOf(item.key, item.computed) === key
-              )
-            : undefined;
+        if (node.type !== AST_NODE_TYPES.ObjectExpression) {
+          return "";
+        }
 
-        return property ? text(property.value) : "";
+        for (const item of node.properties) {
+          if (
+            item.type === AST_NODE_TYPES.Property &&
+            nameOf(item.key, item.computed) === key
+          ) {
+            return text(item.value);
+          }
+        }
+
+        return "";
       }
     }
   }
