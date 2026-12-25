@@ -5,6 +5,8 @@ export default defineConfig({
     environment: "node",
     include: ["tests/**/*.test.ts"],
     globals: false,
-    restoreMocks: true
+    restoreMocks: true,
+    // The fuzz tests parse hundreds of programs, on a runner shared by all packages
+    testTimeout: 30_000
   }
 });
