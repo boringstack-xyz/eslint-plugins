@@ -41,6 +41,18 @@ ruleTester.run(RULE_NAME, transactionUsesTxNotDbRule, {
   ],
   invalid: [
     {
+      code: `
+        class Users {
+          async move() {
+            await this.db.transaction(async trx => {
+              await this.db("a").insert({});
+            });
+          }
+        }
+      `,
+      errors: [{ messageId: "outerDbInsideTx" }]
+    },
+    {
       // db.insert inside transaction — flagged.
       code: `
         async function fn() {
