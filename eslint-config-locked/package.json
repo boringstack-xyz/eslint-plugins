@@ -1,6 +1,6 @@
 {
   "name": "@boring-stack-pkg/eslint-config-locked",
-  "version": "0.0.0",
+  "version": "0.1.0",
   "description": "Locks an ESLint config: no warnings, no inline disables, and a check that a repo's own config is not weaker.",
   "type": "module",
   "packageManager": "pnpm@10.33.0",
