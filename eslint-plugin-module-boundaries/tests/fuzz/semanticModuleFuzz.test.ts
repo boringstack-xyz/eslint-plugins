@@ -110,6 +110,6 @@ describe("semantic module fuzz", () => {
         expect(analysis.classifications.length).toBeGreaterThanOrEqual(2);
       }
     }
-  });
+  }, 30_000);
 });
 

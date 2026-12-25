@@ -1,0 +1,28 @@
+version: 2
+updates:
+  - package-ecosystem: npm
+    directory: /
+    schedule:
+      interval: weekly
+    # Skip versions younger than three days, so a compromised release has time
+    # to be caught and pulled before it is proposed here.
+    cooldown:
+      default-days: 3
+    open-pull-requests-limit: 5
+    groups:
+      # What consumers install. A bump here needs a changeset to be released.
+      runtime:
+        dependency-type: production
+      tooling:
+        dependency-type: development
+        update-types: [minor, patch]
+
+  - package-ecosystem: github-actions
+    directory: /
+    schedule:
+      interval: weekly
+    cooldown:
+      default-days: 3
+    groups:
+      actions:
+        patterns: ["*"]
