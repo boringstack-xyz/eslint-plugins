@@ -29,6 +29,7 @@ For documentation on how architecture rules are enforced in CI and review, see [
 
 | Package                                                                                                        | Description                                     |
 | -------------------------------------------------------------------------------------------------------------- | ----------------------------------------------- |
+| [`@boring-stack-pkg/eslint-config-locked`](./eslint-config-locked)                                             | Keeps a repo from weakening its own rules.      |
 | [`@boring-stack-pkg/eslint-plugin-audit-log`](./eslint-plugin-audit-log)                                       | Audit mutations, prevent PII in audit metadata. |
 | [`@boring-stack-pkg/eslint-plugin-bullmq`](./eslint-plugin-bullmq)                                             | BullMQ job conventions and safety.              |
 | [`@boring-stack-pkg/eslint-plugin-cache-keys`](./eslint-plugin-cache-keys)                                     | Cache key conventions and collision prevention. |
@@ -38,11 +39,13 @@ For documentation on how architecture rules are enforced in CI and review, see [
 | [`@boring-stack-pkg/eslint-plugin-drizzle-conventions`](./eslint-plugin-drizzle-conventions)                   | Drizzle ORM usage rules.                        |
 | [`@boring-stack-pkg/eslint-plugin-elysia`](./eslint-plugin-elysia)                                             | Elysia framework conventions.                   |
 | [`@boring-stack-pkg/eslint-plugin-env-access`](./eslint-plugin-env-access)                                     | Centralised, typed env access.                  |
+| [`@boring-stack-pkg/eslint-plugin-fastify`](./eslint-plugin-fastify)                                           | Fastify routes name their permission.           |
 | [`@boring-stack-pkg/eslint-plugin-i18n-keys`](./eslint-plugin-i18n-keys)                                       | i18n key conventions.                           |
 | [`@boring-stack-pkg/eslint-plugin-jwt-cookies`](./eslint-plugin-jwt-cookies)                                   | JWT-in-cookie safety.                           |
 | [`@boring-stack-pkg/eslint-plugin-module-boundaries`](./eslint-plugin-module-boundaries)                       | Cross-module import boundaries.                 |
 | [`@boring-stack-pkg/eslint-plugin-oauth-security`](./eslint-plugin-oauth-security)                             | OAuth implementation guardrails.                |
 | [`@boring-stack-pkg/eslint-plugin-react-component-architecture`](./eslint-plugin-react-component-architecture) | React component layering.                       |
+| [`@boring-stack-pkg/eslint-plugin-request-security`](./eslint-plugin-request-security)                         | Request values stay out of URLs, SQL and CSV.   |
 | [`@boring-stack-pkg/eslint-plugin-resource-architecture`](./eslint-plugin-resource-architecture)               | Resource-oriented backend architecture.         |
 | [`@boring-stack-pkg/eslint-plugin-stripe-webhooks`](./eslint-plugin-stripe-webhooks)                           | Stripe webhook safety.                          |
 | [`@boring-stack-pkg/eslint-plugin-structured-logging`](./eslint-plugin-structured-logging)                     | Structured logging conventions.                 |
