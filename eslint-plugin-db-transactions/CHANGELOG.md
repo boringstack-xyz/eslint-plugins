@@ -1,5 +1,11 @@
 # @boring-stack-pkg/eslint-plugin-db-transactions
 
+## 0.2.0
+
+### Minor Changes
+
+- [#32](https://github.com/boringstack-xyz/eslint-plugins/pull/32) [`0f2a1fc`](https://github.com/boringstack-xyz/eslint-plugins/commit/0f2a1fc5e3a085863cca7dd17da99fe085a9bbed) Thanks [@agjs](https://github.com/agjs)! - Knex support. New rule `no-outer-handle-in-transaction`: whatever opened a transaction must not be used inside it, for reads as well as writes. The other two rules now also know `this.db`, `db("table").insert()` and `.del()`.
+
 ## 0.1.3
 
 ### Patch Changes
