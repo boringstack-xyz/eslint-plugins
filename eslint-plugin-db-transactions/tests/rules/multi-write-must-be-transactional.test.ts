@@ -7,6 +7,18 @@ import { ruleTester } from "../test-utils/ruleTester";
 ruleTester.run(RULE_NAME, multiWriteMustBeTransactionalRule, {
   valid: [
     {
+      code: `
+        class Users {
+          async move() {
+            await this.db.transaction(async trx => {
+              await trx("a").insert({});
+              await trx("b").where({ id }).del();
+            });
+          }
+        }
+      `
+    },
+    {
       // Single write — fine.
       code: `
         async function createOne() {
@@ -48,6 +60,18 @@ ruleTester.run(RULE_NAME, multiWriteMustBeTransactionalRule, {
     }
   ],
   invalid: [
+    {
+      // Knex, with the handle on the class
+      code: `
+        class Users {
+          async move() {
+            await this.db("a").insert({});
+            await this.db("b").where({ id }).del();
+          }
+        }
+      `,
+      errors: [{ messageId: "multiWriteOutsideTx" }]
+    },
     {
       code: `
         async function createMany() {

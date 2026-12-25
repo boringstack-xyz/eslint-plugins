@@ -3,6 +3,7 @@ import type { TSESLint } from "@typescript-eslint/utils";
 import { recommendedRules } from "./configs/recommended";
 import { rules } from "./rules";
 import { multiWriteMustBeTransactionalRule } from "./rules/multi-write-must-be-transactional";
+import { noOuterHandleInTransactionRule } from "./rules/no-outer-handle-in-transaction";
 import { transactionUsesTxNotDbRule } from "./rules/transaction-uses-tx-not-db";
 
 type DbTransactionsPlugin = TSESLint.FlatConfig.Plugin & {
@@ -27,6 +28,7 @@ plugin.configs.recommended = {
 
 export {
   multiWriteMustBeTransactionalRule,
+  noOuterHandleInTransactionRule,
   transactionUsesTxNotDbRule
 };
 export { rules };

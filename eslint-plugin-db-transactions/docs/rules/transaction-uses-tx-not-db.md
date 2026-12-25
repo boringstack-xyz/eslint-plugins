@@ -18,7 +18,7 @@ each one.
 ```ts
 {
   dbNames?: string[];           // default: ["db"]
-  writeMethods?: string[];      // default: ["insert", "update", "delete", "upsert", "execute"]
+  writeMethods?: string[];      // default: ["insert", "update", "delete", "del", "upsert", "execute"]
   transactionMethod?: string;   // default: "transaction"
 }
 ```

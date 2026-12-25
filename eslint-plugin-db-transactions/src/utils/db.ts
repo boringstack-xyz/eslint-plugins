@@ -6,6 +6,7 @@ export const DEFAULT_WRITE_METHODS: readonly string[] = [
   "insert",
   "update",
   "delete",
+  "del",
   "upsert",
   "execute"
 ];
@@ -13,14 +14,21 @@ export const DEFAULT_WRITE_METHODS: readonly string[] = [
 export const DEFAULT_TRANSACTION_METHOD = "transaction";
 
 /**
- * Returns the leftmost identifier name in a (possibly chained)
- * MemberExpression. `db.insert(...).values(...)` → "db".
+ * Returns the leftmost name in a (possibly chained) MemberExpression.
+ * `db.insert(...).values(...)` and `this.db("users").insert(...)` → "db".
  */
 export function getRootIdentifierName(
   node: TSESTree.Node
 ): string | null {
   let current: TSESTree.Node = node;
   while (current.type === AST_NODE_TYPES.MemberExpression) {
+    if (
+      current.object.type === AST_NODE_TYPES.ThisExpression &&
+      !current.computed &&
+      current.property.type === AST_NODE_TYPES.Identifier
+    ) {
+      return current.property.name;
+    }
     current = current.object;
   }
   if (current.type === AST_NODE_TYPES.Identifier) {
@@ -64,7 +72,8 @@ export function matchDbMethodCall(
 
 /**
  * Returns the callback argument when `node` is a transaction call:
- *   `<id>.transaction(<callback>)` where `<id>` ∈ dbNames.
+ *   `<id>.transaction(<callback>)` or `this.<id>.transaction(<callback>)`
+ *   where `<id>` ∈ dbNames.
  * Returns null otherwise.
  */
 export function matchTransactionCall(
@@ -85,10 +94,11 @@ export function matchTransactionCall(
   ) {
     return null;
   }
-  if (callee.object.type !== AST_NODE_TYPES.Identifier) {
-    return null;
-  }
-  if (!dbNames.has(callee.object.name)) {
+  const dbName =
+    callee.object.type === AST_NODE_TYPES.CallExpression
+      ? null
+      : getRootIdentifierName(callee.object);
+  if (dbName === null || !dbNames.has(dbName)) {
     return null;
   }
   const cb = node.arguments[0];
@@ -99,5 +109,5 @@ export function matchTransactionCall(
   ) {
     return null;
   }
-  return { dbName: callee.object.name, callback: cb };
+  return { dbName, callback: cb };
 }
