@@ -66,6 +66,8 @@ jobs:
         with:
           version: pnpm version-packages
           publish: echo "Version PR only"
+          # Signed by GitHub: the rules for main accept only signed commits
+          commitMode: github-api
           commit: "chore: version packages"
           title: "chore: version packages"
         env:
