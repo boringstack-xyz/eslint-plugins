@@ -21,4 +21,4 @@
 "@boring-stack-pkg/eslint-plugin-three": patch
 ---
 
-Publish with npm provenance, move `@typescript-eslint/utils` to 8.77.0 so the plugin loads under ESLint 10, and allow ESLint 10 in `peerDependencies`.
+Publish with npm provenance, move `@typescript-eslint/utils` to 8.77.0 so the plugin loads under ESLint 10, and allow ESLint 10 in `peerDependencies`. Runtime dependencies with known advisories are bumped: `micromatch` to 4.0.8 and `yaml` to 2.9.1.
