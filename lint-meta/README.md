@@ -64,6 +64,7 @@ eslint-locked baseline .lint-base/meta-suppressions.json meta-suppressions.json
 | `links-exist`                  | Links between the repo's documents lead somewhere.                                           |
 | `lint-plugins-used`            | Every installed ESLint plugin is part of the lint config.                                    |
 | `logic-has-test`               | A file with logic has a test next to it.                                                     |
+| `no-hidden-files`              | Two files don't differ only in .ts and .tsx: TypeScript would skip one.                      |
 | `no-outside-values-in-scripts` | Values from outside reach a workflow's script as variables.                                  |
 | `no-suppression-comments`      | No comment switches off a compiler, linter or formatter.                                     |
 | `one-library-per-job`          | Two libraries for the same job aren't installed together.                                    |

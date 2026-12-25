@@ -114,6 +114,11 @@ const CASES: readonly ICase[] = [
     bad: { "src/a.ts": "run(); // @ts-ignore" }
   },
   {
+    rule: "no-hidden-files",
+    good: { "src/a.test.ts": "", "src/a.view.test.tsx": "" },
+    bad: { "src/a.test.ts": "", "src/a.test.tsx": "" }
+  },
+  {
     rule: "helpers-have-one-home",
     options: { helpers: { now: "src/time.ts" } },
     good: { "src/time.ts": "export const now = 1;", "src/a.ts": "use(now);" },

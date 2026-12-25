@@ -20,6 +20,7 @@ import {
   linksExist,
   lintPluginsUsed,
   logicHasTest,
+  noHiddenFiles,
   noSuppressionComments,
   skippedTestsTracked
 } from "./source";
@@ -39,6 +40,7 @@ export const rules = {
   "links-exist": linksExist,
   "lint-plugins-used": lintPluginsUsed,
   "logic-has-test": logicHasTest,
+  "no-hidden-files": noHiddenFiles,
   "no-outside-values-in-scripts": noOutsideValuesInScripts,
   "no-suppression-comments": noSuppressionComments,
   "one-library-per-job": oneLibraryPerJob,

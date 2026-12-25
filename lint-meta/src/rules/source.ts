@@ -253,3 +253,29 @@ export const linksExist = defineRule({
       })
     )
 });
+
+export const noHiddenFiles = defineRule({
+  description:
+    "Two files don't differ only in .ts and .tsx: TypeScript would skip one.",
+  defaults: {
+    files: ["**/*.{cts,mts,ts,tsx}"] as readonly string[]
+  },
+  run: (repo, { files }) => {
+    const seen = new Map<string, string>();
+
+    return repo.files(files).flatMap((file) => {
+      const name = file.replace(/(?:\.d)?\.[cm]?tsx?$/, "");
+      const other = seen.get(name);
+      seen.set(name, other ?? file);
+
+      return other === undefined
+        ? []
+        : [
+            {
+              file,
+              message: `Rename it: next to ${other}, TypeScript doesn't check it.`
+            }
+          ];
+    });
+  }
+});
