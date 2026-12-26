@@ -1,5 +1,11 @@
 # @boring-stack-pkg/eslint-plugin-react-component-architecture
 
+## 0.3.3
+
+### Patch Changes
+
+- [#34](https://github.com/boringstack-xyz/eslint-plugins/pull/34) [`7472332`](https://github.com/boringstack-xyz/eslint-plugins/commit/747233290bcd03cb1b1f59c3f80105c7175faf95) Thanks [@agjs](https://github.com/agjs)! - `index-must-reexport-default`: the message shows a statement that can be copied, and the component's name may stand anywhere in the export list.
+
 ## 0.3.2
 
 ### Patch Changes
