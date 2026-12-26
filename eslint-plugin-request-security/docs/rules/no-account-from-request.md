@@ -11,6 +11,7 @@ An account id in the query, the body or the path is only what the caller claims.
 ```ts
 {
   accountKeys?: string[];  // default: ["accountId", "account_id", "organizationId", "tenantId", "workspaceId"]
+  checks?: string[];       // functions that compare the claimed account with the session
   requestNames?: string[]; // default: ["req", "request"]
   suggestion?: string;     // default: "Read it from the session."
 }
@@ -28,6 +29,12 @@ Valid:
 
 ```ts
 const { accountId } = req.session;
+```
+
+With `checks: ["oneOf"]`, for a user who may act on more than one account:
+
+```ts
+const accountId = oneOf(req.body.accountId, session.accountIds);
 ```
 
 ## What it doesn't see

@@ -12,9 +12,32 @@ ruleTester.run(RULE_NAME, noAccountFromRequestRule, {
       code: "load(req.query.accountId);",
       options: [{ accountKeys: ["slug"] }]
     },
-    { code: "load(other.body.accountId);" }
+    { code: "load(other.body.accountId);" },
+    {
+      code: "const id = oneOf(req.body?.accountId, linked);",
+      options: [{ checks: ["oneOf"] }]
+    },
+    {
+      code: "accounts.leave(user, req.query.accountId!);",
+      options: [{ checks: ["leave"] }]
+    }
   ],
   invalid: [
+    {
+      code: "load(req.body.accountId);",
+      options: [{ checks: ["oneOf"] }],
+      errors: [{ messageId: "claimed" }]
+    },
+    {
+      code: "oneOf({ id: req.body.accountId });",
+      options: [{ checks: ["oneOf"] }],
+      errors: [{ messageId: "claimed" }]
+    },
+    {
+      code: "const { accountId } = req.body; oneOf(accountId);",
+      options: [{ checks: ["oneOf"] }],
+      errors: [{ messageId: "claimed" }]
+    },
     { code: "load(req.params.accountId);", errors: [{ messageId: "claimed" }] },
     {
       code: "const { accountId: id } = req.body;",
