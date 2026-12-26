@@ -41,7 +41,7 @@ export const indexMustReexportDefaultRule = createRule<RuleOptions, MessageIds>(
     schema: [],
     messages: {
       mustReexport:
-        "index.ts must contain re-export: export {{ default as {{name}} }} from \"./{{name}}\";",
+        "index.ts must contain: {{statement}}",
       unexpectedStatement:
         "Unexpected statement in index.ts - only re-exports are allowed"
     }
@@ -73,22 +73,15 @@ export const indexMustReexportDefaultRule = createRule<RuleOptions, MessageIds>(
             stmt.type === AST_NODE_TYPES.ExportNamedDeclaration &&
             stmt.declaration === null
           ) {
-            // Check for default re-export
-            if (stmt.specifiers.length > 0) {
-              const spec = stmt.specifiers[0];
-              if (
-                spec &&
+            const isDefaultReexport = stmt.specifiers.some(
+              (spec) =>
                 spec.type === AST_NODE_TYPES.ExportSpecifier &&
-                spec.exported &&
                 spec.exported.type === AST_NODE_TYPES.Identifier &&
                 spec.exported.name === componentName &&
-                spec.local &&
                 spec.local.type === AST_NODE_TYPES.Identifier &&
                 spec.local.name === "default"
-              ) {
-                foundDefaultExport = true;
-              }
-            }
+            );
+            foundDefaultExport ||= isDefaultReexport;
             // Type re-exports are OK too
             continue;
           }
@@ -111,7 +104,9 @@ export const indexMustReexportDefaultRule = createRule<RuleOptions, MessageIds>(
           context.report({
             node: program,
             messageId: "mustReexport",
-            data: { name: componentName }
+            data: {
+              statement: `export { default as ${componentName} } from "./${componentName}";`
+            }
           });
         }
       }
