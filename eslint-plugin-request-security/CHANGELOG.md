@@ -1,5 +1,11 @@
 # @boring-stack-pkg/eslint-plugin-request-security
 
+## 0.2.0
+
+### Minor Changes
+
+- [#36](https://github.com/boringstack-xyz/eslint-plugins/pull/36) [`7f94e63`](https://github.com/boringstack-xyz/eslint-plugins/commit/7f94e63ff9606bb03f8f64250fc716b74e880f8a) Thanks [@agjs](https://github.com/agjs)! - `no-account-from-request` takes `checks`: functions that compare the claimed account with the session. A claimed account may go straight into one of them, and nowhere else.
+
 ## 0.1.0
 
 ### Minor Changes
