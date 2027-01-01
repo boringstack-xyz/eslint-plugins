@@ -46,7 +46,7 @@
   ],
   "dependencies": {
     "@boring-stack-pkg/eslint-config-locked": "workspace:*",
-    "tinyglobby": "0.2.15",
+    "tinyglobby": "0.2.17",
     "yaml": "2.9.1"
   },
   "devDependencies": {
